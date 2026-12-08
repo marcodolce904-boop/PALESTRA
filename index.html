@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Palestra</title>
+  <meta name="theme-color" content="#0f766e" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0b1514" media="(prefers-color-scheme: dark)">
+  <meta name="color-scheme" content="light dark">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Palestra">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <link rel="icon" type="image/png" href="icons/icon-192.png">
+  <link rel="stylesheet" href="app.css">
+</head>
+<body>
+  <div id="banner" class="banner" hidden></div>
+  <main id="app" class="wrap" aria-live="polite">
+    <p class="loading">Caricamento…</p>
+  </main>
+
+  <div id="timer" class="timer" hidden>
+    <div class="timer-bar"><span id="timer-fill"></span></div>
+    <div class="timer-row">
+      <div class="timer-text">
+        <span class="timer-label" id="timer-label">Recupero</span>
+        <span class="timer-time" id="timer-time">0:00</span>
+      </div>
+      <button type="button" class="btn small" data-act="timer-add">+30 s</button>
+      <button type="button" class="btn small ghost" data-act="timer-stop">Chiudi</button>
+    </div>
+  </div>
+
+  <div id="modal" class="modal" hidden>
+    <div class="sheet" role="dialog" aria-modal="true" aria-labelledby="modal-msg">
+      <p id="modal-msg"></p>
+      <div class="sheet-actions">
+        <button type="button" class="btn ghost" id="modal-no">Annulla</button>
+        <button type="button" class="btn danger" id="modal-ok">Conferma</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="toast" class="toast" role="status" hidden></div>
+
+  <script src="app.js"></script>
+</body>
+</html>

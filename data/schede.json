@@ -1,0 +1,958 @@
+{
+ "versione": 1,
+ "aggiornato": "2026-12-08",
+ "nota": "Foto generate con AI a scopo illustrativo: i macchinari della tua palestra possono essere diversi. Per ogni dubbio su carichi o esercizi senti un fisioterapista o il medico.",
+ "schede": [
+  {
+   "id": "parte-alta",
+   "day": "Martedì",
+   "title": "Parte alta",
+   "subtitle": "Obiettivo massa muscolare. Tutti i gruppi, soprattutto su macchinari, senza bilanciere e senza carichi sulla schiena. A regime circa 2 ore.",
+   "warmup": "Prima di iniziare: cyclette 5-8 minuti, poi 1-2 serie leggere del primo esercizio e 1 serie leggera del primo esercizio di ogni nuovo gruppo muscolare.",
+   "boxes": [
+    {
+     "title": "Come partire",
+     "items": [
+      "Settimane 1-3: usa il numero di serie indicato come \"Sett. 1-3\". Dura circa 90-100 minuti e serve ad adattare tendini, articolazioni e schiena. Poi passi alle serie piene.",
+      "Ogni serie finisce con 1-3 ripetizioni ancora in riserva. Nelle prime 3 settimane almeno 3.",
+      "Movimento controllato: 2-3 secondi in discesa, nessuno slancio.",
+      "Quando fai tutte le serie al massimo delle ripetizioni con tecnica pulita, la volta dopo aumenta di 2,5 kg (o di una piastrina).",
+      "Dolore acuto alla schiena, dolore che scende nella gamba o formicolio: fermati subito."
+     ]
+    },
+    {
+     "title": "Per crescere davvero",
+     "items": [
+      "Frequenza: se vuoi, giovedì a fine seduta gambe aggiungi 15-20 minuti: 2 serie di alzate laterali, 2 di curl, 2 di pushdown, 2 di reverse pec deck.",
+      "Mangiare: circa 1,6-2 g di proteine per kg di peso al giorno e un piccolo surplus calorico.",
+      "Dormire: almeno 7 ore.",
+      "Durata: meglio 2 ore fatte bene che 2 ore e mezza stanco."
+     ]
+    }
+   ],
+   "levels": [
+    {
+     "name": "Scheda",
+     "exercises": [
+      {
+       "group": "Petto",
+       "name": "Chest press (macchina, piana)",
+       "img": "img/alta/01.jpg",
+       "sets": 4,
+       "sets13": 3,
+       "reps": "8-12",
+       "rest": "2 min",
+       "how": [
+        "Regola il sedile: le maniglie sono all'altezza del centro del petto.",
+        "Scapole indietro e in basso, petto in fuori, schiena appoggiata al cuscino.",
+        "Spingi senza bloccare i gomiti, torna in 2-3 secondi fino a sentire l'allungamento."
+       ],
+       "warn": "Se senti dolore davanti alla spalla, riduci l'ampiezza o il carico.",
+       "weight": true,
+       "alts": [
+        {
+         "text": "Panca piana con manubri, 3×8-12: schiena appoggiata, piedi a terra.",
+         "img": "img/alta/alt-9.jpg"
+        },
+        {
+         "text": "Piegamenti a terra o con le mani su una panca, 3×8-15.",
+         "img": "img/alta/alt-10.jpg"
+        }
+       ]
+      },
+      {
+       "group": "Petto",
+       "name": "Chest press inclinata (macchina)",
+       "img": "img/alta/02.jpg",
+       "sets": 3,
+       "sets13": 2,
+       "reps": "8-12",
+       "rest": "2 min",
+       "how": [
+        "Sedile regolato in modo che le maniglie partano all'altezza della parte alta del petto.",
+        "Spingi verso l'alto e in avanti, gomiti leggermente avanti al busto."
+       ],
+       "warn": "Non inarcare la zona lombare per spingere di più: la schiena resta sul cuscino.",
+       "weight": true,
+       "alts": [
+        {
+         "text": "Panca inclinata a 30° con manubri, 3×8-12. Schiena sempre appoggiata.",
+         "img": "img/alta/alt-1.jpg"
+        },
+        {
+         "text": "Piegamenti con le mani su una panca (più facili dei piegamenti a terra), 3×8-15.",
+         "img": "img/alta/alt-7.jpg"
+        }
+       ]
+      },
+      {
+       "group": "Petto",
+       "name": "Pec deck (butterfly)",
+       "img": "img/alta/03.jpg",
+       "sets": 3,
+       "sets13": 2,
+       "reps": "10-15",
+       "rest": "90 sec",
+       "how": [
+        "Gomiti poco sotto l'altezza delle spalle, avambracci sui cuscinetti.",
+        "Porta le braccia davanti al petto, pausa di 1 secondo, torna senza far sbattere i pesi."
+       ],
+       "warn": "Non andare troppo indietro in apertura: il lavoro è sul petto, non sulla spalla.",
+       "weight": true,
+       "alts": [
+        {
+         "text": "Croci con manubri leggeri su panca inclinata a 30°, 3×10-15, gomiti poco piegati.",
+         "img": "img/alta/alt-11.jpg"
+        },
+        {
+         "text": "Croci ai cavi alti incrociati, se disponibili.",
+         "img": "img/alta/alt-12.jpg"
+        }
+       ]
+      },
+      {
+       "group": "Dorsali e schiena",
+       "name": "Lat machine (presa larga)",
+       "img": "img/alta/04.jpg",
+       "sets": 4,
+       "sets13": 3,
+       "reps": "8-12",
+       "rest": "2 min",
+       "how": [
+        "Presa poco più larga delle spalle, cosce bloccate sotto i cuscinetti.",
+        "Tira la barra verso la parte alta del petto, gomiti in basso e indietro, petto in fuori.",
+        "Sali in 2-3 secondi, senza dondolare all'indietro."
+       ],
+       "warn": "Barra davanti al volto, non dietro alla nuca.",
+       "weight": true,
+       "alts": [
+        {
+         "text": "Tirate al cavo alto con maniglia o corda, presa neutra, 3×8-12.",
+         "img": "img/alta/alt-13.jpg"
+        },
+        {
+         "text": "Tirate con elastico fissato in alto, da seduto o in ginocchio, 3×10-15.",
+         "img": "img/alta/alt-14.jpg"
+        }
+       ]
+      },
+      {
+       "group": "Dorsali e schiena",
+       "name": "Rematore alla macchina (petto appoggiato)",
+       "img": "img/alta/05.jpg",
+       "sets": 4,
+       "sets13": 3,
+       "reps": "8-12",
+       "rest": "2 min",
+       "how": [
+        "Petto contro il cuscino per tutta la serie.",
+        "Tira i gomiti indietro, stringi le scapole per 1 secondo, torna lento."
+       ],
+       "warn": "Non staccare il petto dal cuscino e non usare slancio: il lavoro è dei dorsali, non della schiena bassa.",
+       "weight": true,
+       "alts": [
+        {
+         "text": "Rematore con manubri a petto appoggiato su panca inclinata a 30-45°, 3×8-12.",
+         "img": "img/alta/alt-2.jpg"
+        },
+        {
+         "text": "Rematore al cavo basso da seduto, busto fermo, 3×10-12.",
+         "img": "img/alta/alt-15.jpg"
+        }
+       ]
+      },
+      {
+       "group": "Dorsali e schiena",
+       "name": "Trazioni assistite (presa neutra)",
+       "img": "img/alta/06.jpg",
+       "sets": 3,
+       "sets13": 2,
+       "reps": "6-10",
+       "rest": "2 min",
+       "how": [
+        "Scegli il contrappeso che ti permette tutte le ripetizioni complete.",
+        "Tira fino a portare il mento sopra le maniglie, scendi in 2-3 secondi.",
+        "Quando riesci a fare 10 ripetizioni, diminuisci il contrappeso."
+       ],
+       "warn": "Niente dondolio: se serve slancio, aumenta l'assistenza.",
+       "weight": true,
+       "alts": [
+        {
+         "text": "Lat machine con presa neutra o stretta, 3×6-10.",
+         "img": "img/alta/alt-16.jpg"
+        },
+        {
+         "text": "Rematore a un braccio con manubrio, mano e ginocchio sulla panca, schiena neutra, 3×8-10 per lato.",
+         "img": "img/alta/alt-17.jpg"
+        }
+       ]
+      },
+      {
+       "group": "Spalle",
+       "name": "Shoulder press (macchina)",
+       "img": "img/alta/07.jpg",
+       "sets": 4,
+       "sets13": 3,
+       "reps": "8-12",
+       "rest": "2 min",
+       "how": [
+        "Schienale ben appoggiato, maniglie all'altezza delle spalle.",
+        "Spingi verso l'alto senza bloccare i gomiti.",
+        "Scendi controllato fino a circa 90° di gomito."
+       ],
+       "warn": "Non inarcare la zona lombare: se succede, scendi di carico.",
+       "weight": true,
+       "alts": [
+        {
+         "text": "Shoulder press con manubri da seduto, schienale a 80-90°, 3×8-12.",
+         "img": "img/alta/alt-18.jpg"
+        },
+        {
+         "text": "Alzate frontali alternate con manubri leggeri, 2×12.",
+         "img": "img/alta/alt-19.jpg"
+        }
+       ]
+      },
+      {
+       "group": "Spalle",
+       "name": "Alzate laterali (macchina)",
+       "img": "img/alta/08.jpg",
+       "sets": 3,
+       "sets13": 2,
+       "reps": "12-15",
+       "rest": "60-90 sec",
+       "how": [
+        "Gomiti leggermente piegati, spingi con i gomiti verso l'esterno, non con le mani.",
+        "Sali fino all'altezza delle spalle e scendi in 2 secondi."
+       ],
+       "warn": "Carico moderato: con slancio lavorano trapezi e schiena invece del deltoide.",
+       "weight": true,
+       "alts": [
+        {
+         "text": "Alzate laterali con manubri da seduto, 3-6 kg, 3×12-15.",
+         "img": "img/alta/alt-3.jpg"
+        },
+        {
+         "text": "Alzate laterali al cavo basso a un braccio, 3×12-15.",
+         "img": "img/alta/alt-20.jpg"
+        }
+       ]
+      },
+      {
+       "group": "Spalle",
+       "name": "Reverse pec deck (deltoidi posteriori)",
+       "img": "img/alta/09.jpg",
+       "sets": 3,
+       "sets13": 2,
+       "reps": "12-15",
+       "rest": "60-90 sec",
+       "how": [
+        "Petto contro il cuscino, braccia quasi distese.",
+        "Apri indietro fino all'altezza delle spalle, pausa di 1 secondo, torna lento."
+       ],
+       "warn": "Il carico deve essere leggero: è un muscolo piccolo.",
+       "weight": true,
+       "alts": [
+        {
+         "text": "Alzate posteriori con manubri leggeri, petto appoggiato su panca inclinata, 3×12-15.",
+         "img": "img/alta/alt-4.jpg"
+        },
+        {
+         "text": "Face pull ai cavi con corda, 3×12-15.",
+         "img": "img/alta/alt-21.jpg"
+        }
+       ]
+      },
+      {
+       "group": "Bicipiti",
+       "name": "Curl alla macchina (preacher)",
+       "img": "img/alta/10.jpg",
+       "sets": 3,
+       "sets13": 2,
+       "reps": "10-12",
+       "rest": "90 sec",
+       "how": [
+        "Braccia appoggiate sul cuscino inclinato, sedile alla giusta altezza.",
+        "Porta le maniglie verso le spalle, torna fino a quasi estendere senza scatti."
+       ],
+       "warn": "Non staccare i gomiti dal cuscino.",
+       "weight": true,
+       "alts": [
+        {
+         "text": "Curl con manubri su panca inclinata a 45-60°, gomiti fermi, 3×10-12.",
+         "img": "img/alta/alt-5.jpg"
+        },
+        {
+         "text": "Curl concentrato da seduto con il gomito appoggiato alla coscia, 3×10-12 per lato.",
+         "img": "img/alta/alt-22.jpg"
+        }
+       ]
+      },
+      {
+       "group": "Bicipiti",
+       "name": "Curl a martello (manubri, seduto con schienale)",
+       "img": "img/alta/11.jpg",
+       "sets": 3,
+       "sets13": 2,
+       "reps": "10-12",
+       "rest": "60-90 sec",
+       "how": [
+        "Schiena appoggiata allo schienale, presa neutra (pollici verso l'alto).",
+        "Piega un braccio per volta, gomito fermo vicino al fianco, scendi in 2 secondi."
+       ],
+       "warn": "Niente slancio con il busto.",
+       "weight": true,
+       "alts": [
+        {
+         "text": "Curl a martello ai cavi con corda, 3×10-12.",
+         "img": "img/alta/alt-23.jpg"
+        },
+        {
+         "text": "Curl a martello in piedi con manubri, schiena appoggiata a una parete.",
+         "img": "img/alta/alt-24.jpg"
+        }
+       ]
+      },
+      {
+       "group": "Tricipiti",
+       "name": "Pushdown ai cavi (corda)",
+       "img": "img/alta/12.jpg",
+       "sets": 3,
+       "sets13": 2,
+       "reps": "10-12",
+       "rest": "90 sec",
+       "how": [
+        "Gomiti fermi ai fianchi, busto dritto.",
+        "Spingi la corda verso il basso e apri le mani a fine corsa, torna fino a circa 90° di gomito."
+       ],
+       "warn": "Se il busto oscilla, il carico è troppo alto.",
+       "weight": true,
+       "alts": [
+        {
+         "text": "Estensioni con manubrio sopra la testa da seduto con schienale, 3×10-12.",
+         "img": "img/alta/alt-6.jpg"
+        },
+        {
+         "text": "Kickback con manubrio, busto appoggiato a una panca inclinata, 3×12.",
+         "img": "img/alta/alt-25.jpg"
+        }
+       ]
+      },
+      {
+       "group": "Tricipiti",
+       "name": "Dip machine (tricipiti, da seduto)",
+       "img": "img/alta/13.jpg",
+       "sets": 3,
+       "sets13": 2,
+       "reps": "8-12",
+       "rest": "90 sec",
+       "how": [
+        "Schiena appoggiata, maniglie lungo i fianchi.",
+        "Spingi verso il basso fino a distendere i gomiti, risali controllato."
+       ],
+       "warn": "Non sollevare le spalle verso le orecchie.",
+       "weight": true,
+       "alts": [
+        {
+         "text": "Estensione sopra la testa con un manubrio a due mani, schienale dritto, gomiti stretti, 3×10-12.",
+         "img": "img/alta/alt-6.jpg"
+        },
+        {
+         "text": "Piegamenti a mani strette a terra o su panca, 3×8-12.",
+         "img": "img/alta/alt-8.jpg"
+        }
+       ]
+      },
+      {
+       "group": "Lombari e core",
+       "name": "Lombari alla macchina (lumbar extension)",
+       "img": "img/alta/14.jpg",
+       "sets": 2,
+       "reps": "10-12",
+       "rest": "60 sec",
+       "how": [
+        "Carico molto leggero, schiena appoggiata, parti da posizione eretta.",
+        "Movimento corto e lento, senza andare oltre la posizione neutra."
+       ],
+       "warn": "Non andare in iperestensione. Se dà fastidio, salta questo esercizio e fai bird dog.",
+       "weight": true,
+       "alts": [
+        {
+         "text": "Bird dog, 2×8 per lato, lento e senza inarcare la schiena.",
+         "img": "img/alta/alt-26.jpg"
+        },
+        {
+         "text": "Ponte glutei a terra, 2×12.",
+         "img": "img/alta/alt-27.jpg"
+        }
+       ]
+      },
+      {
+       "group": "Lombari e core",
+       "name": "Pallof press ai cavi",
+       "img": "img/alta/15.jpg",
+       "sets": 3,
+       "sets13": 2,
+       "reps": "10 per lato",
+       "rest": "45 sec",
+       "how": [
+        "Posizionati di fianco al cavo, tieni le maniglie al petto e spingi le braccia in avanti.",
+        "Il busto resta fermo: il lavoro è resistere alla rotazione."
+       ],
+       "warn": "Carico leggero e respirazione normale.",
+       "weight": false,
+       "alts": [
+        {
+         "text": "Plank sugli avambracci, 3×30-40 sec.",
+         "img": "img/alta/alt-28.jpg"
+        },
+        {
+         "text": "Dead bug, 3×8 per lato.",
+         "img": "img/alta/alt-29.jpg"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "gambe",
+   "day": "Giovedì",
+   "title": "Parte bassa - Gambe",
+   "subtitle": "Circa 55-65 minuti. Tutto su macchinari o a terra, nessun bilanciere.",
+   "warmup": "Prima di iniziare: cyclette 5-8 minuti, poi 1 serie leggera del primo esercizio.",
+   "boxes": [
+    {
+     "title": "Regole",
+     "items": [
+      "Ogni serie finisce con 2-3 ripetizioni ancora in riserva, mai a cedimento.",
+      "Movimento lento: 2 secondi in discesa, niente rimbalzi o slanci.",
+      "Quando fai tutte le serie al massimo delle ripetizioni con tecnica pulita, la volta dopo aumenta di 2,5 kg.",
+      "Dolore acuto alla schiena, dolore che scende nella gamba o formicolio: fermati subito."
+     ]
+    }
+   ],
+   "levels": [
+    {
+     "name": "Scheda",
+     "exercises": [
+      {
+       "name": "Leg press (piedi dritti)",
+       "img": "img/gambe/01-leg-press.jpg",
+       "sets": 3,
+       "reps": "10-12",
+       "rest": "90 sec - 2 min",
+       "how": [
+        "Piedi a metà pedana, larghezza spalle, punte leggermente aperte.",
+        "Scendi in 2 secondi fino a circa 90° di ginocchio.",
+        "Spingi con tutto il piede, ginocchia in linea con le punte."
+       ],
+       "warn": "Se il bacino si stacca dallo schienale e la zona lombare si arrotonda, scendi meno.",
+       "weight": true,
+       "alts": []
+      },
+      {
+       "name": "Leg curl da seduto",
+       "img": "img/gambe/02-leg-curl.jpg",
+       "sets": 3,
+       "reps": "10-12",
+       "rest": "90 sec",
+       "how": [
+        "Regola lo schienale: il ginocchio è allineato all'asse del macchinario.",
+        "Chiudi il fermo sopra le cosce.",
+        "Piega in 1 secondo, torna in 2-3 secondi, senza strappi."
+       ],
+       "warn": "Non sollevare il bacino dal sedile durante la spinta.",
+       "weight": true,
+       "alts": []
+      },
+      {
+       "name": "Leg extension",
+       "img": "img/gambe/03-leg-extension.jpg",
+       "sets": 3,
+       "reps": "12",
+       "rest": "60-90 sec",
+       "how": [
+        "Asse del macchinario all'altezza del ginocchio, cuscinetto sopra le caviglie.",
+        "Stendi senza dare colpo, pausa di 1 secondo.",
+        "Scendi controllato in 2-3 secondi."
+       ],
+       "warn": "Carico leggero: le ginocchia si adattano più lentamente dei muscoli.",
+       "weight": true,
+       "alts": []
+      },
+      {
+       "name": "Ponte glutei",
+       "img": "img/gambe/04-ponte-glutei.jpg",
+       "sets": 3,
+       "reps": "10-12",
+       "rest": "90 sec",
+       "how": [
+        "Piedi vicini ai glutei, larghezza bacino.",
+        "Spingi sui talloni e sali stringendo i glutei, pausa 1-2 secondi.",
+        "Scendi lentamente, vertebra dopo vertebra."
+       ],
+       "warn": "Non inarcare la zona lombare in alto. Se senti la schiena invece dei glutei, sali meno.",
+       "weight": false,
+       "alts": []
+      },
+      {
+       "name": "Abductor machine",
+       "img": "img/gambe/05-abductor.jpg",
+       "sets": 2,
+       "reps": "12-15",
+       "rest": "60 sec",
+       "how": [
+        "Schiena appoggiata, piedi sui poggiapiedi.",
+        "Apri in 1 secondo, torna in 2 senza sbattere i pesi."
+       ],
+       "warn": "Movimento piccolo e controllato, carico leggero.",
+       "weight": true,
+       "alts": []
+      },
+      {
+       "name": "Calf raise da seduto",
+       "img": "img/gambe/06-calf-raise.jpg",
+       "sets": 3,
+       "reps": "12-15",
+       "rest": "60 sec",
+       "how": [
+        "Cuscino sulle cosce, punta dei piedi sul gradino.",
+        "Sali, pausa, poi scendi piano fino a sentire l'allungamento."
+       ],
+       "warn": "Da seduto non carica la schiena.",
+       "weight": true,
+       "alts": []
+      },
+      {
+       "name": "Dead bug (core)",
+       "img": "img/gambe/07-dead-bug.jpg",
+       "sets": 3,
+       "reps": "8 per lato",
+       "rest": "45 sec",
+       "how": [
+        "La zona lombare resta appoggiata a terra per tutto il tempo.",
+        "Allunga piano espirando, torna, cambia lato."
+       ],
+       "warn": "Se la schiena si stacca da terra, riduci l'ampiezza del movimento.",
+       "weight": false,
+       "alts": []
+      },
+      {
+       "name": "Plank (core)",
+       "img": "img/gambe/08-plank.jpg",
+       "sets": 3,
+       "reps": "20-30 sec",
+       "rest": "45 sec",
+       "how": [
+        "Gomiti sotto le spalle, glutei e addome contratti.",
+        "Respira normalmente, senza trattenere il fiato."
+       ],
+       "warn": "Se il bacino cala o i lombari si inarcano, fermati: meglio una serie breve fatta bene.",
+       "weight": false,
+       "alts": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giorno3",
+   "day": "Giorno 3",
+   "title": "Calisthenics base",
+   "subtitle": "Livello principiante, a corpo libero. Obiettivo: passare da 1 a 5 trazioni pulite e costruire le basi di spinta, gambe e core. Circa 60 minuti.",
+   "warmup": "Riscaldamento: 5 minuti di cyclette, poi i primi due esercizi della lista.",
+   "boxes": [
+    {
+     "title": "Quando la fai",
+     "items": [
+      "Un giorno a scelta, con almeno un giorno di riposo dopo il giovedì (per esempio sabato o domenica).",
+      "Riposo: 2-3 minuti tra i tentativi di trazione, 90 secondi per il resto.",
+      "Chiudi ogni serie con 1-2 ripetizioni ancora in canna. Conta la qualità, non il numero."
+     ]
+    },
+    {
+     "title": "Schiena",
+     "items": [
+      "Sali e scendi dalla sbarra con un gradino o una panca. <b>Non saltare giù e non lasciarti cadere.</b>",
+      "Niente slancio con le gambe (kipping): il corpo resta fermo e dritto.",
+      "Dolore che scende verso la gamba o formicolio: fermati."
+     ]
+    }
+   ],
+   "levels": [
+    {
+     "name": "Livello 1",
+     "sub": "Settimane 1-4. Da 1 trazione a 3 singole pulite nella stessa seduta.",
+     "test": [
+      "3 trazioni singole pulite nella stessa seduta.",
+      "3 serie da 3 negative da 5 secondi.",
+      "3 serie da 12 piegamenti su panca."
+     ],
+     "exercises": [
+      {
+       "name": "Appeso alla sbarra (dead hang)",
+       "img": "img/giorno3/t-01.jpg",
+       "sets": 2,
+       "reps": "20-30 sec (riscaldamento)",
+       "rest": "90 sec",
+       "how": [
+        "Presa poco più larga delle spalle, sali con un gradino e togli i piedi.",
+        "Braccia distese, spalle leggermente lontane dalle orecchie, respira normale."
+       ],
+       "warn": "Per scendere rimetti i piedi sul gradino: non saltare giù.",
+       "weight": false,
+       "alts": []
+      },
+      {
+       "name": "Trazioni scapolari",
+       "img": "img/giorno3/t-02.jpg",
+       "sets": 2,
+       "reps": "8 (riscaldamento)",
+       "rest": "90 sec",
+       "how": [
+        "Dall'appeso, senza piegare i gomiti, tira le spalle in basso e indietro.",
+        "Il corpo sale di pochi centimetri: pausa di 1 secondo, poi torna giù lento."
+       ],
+       "warn": "È un movimento piccolo: i gomiti restano distesi.",
+       "weight": false,
+       "alts": []
+      },
+      {
+       "name": "Trazione singola",
+       "img": "img/giorno3/t-08.jpg",
+       "sets": 3,
+       "reps": "1 tentativo",
+       "rest": "2-3 min",
+       "how": [
+        "Parti a braccia distese, fermo, senza slancio.",
+        "Tira fino al mento sopra la sbarra, poi scendi controllato in 2-3 secondi.",
+        "Una ripetizione per serie, pulita. Riposo pieno, 2-3 minuti."
+       ],
+       "warn": "Se la trazione non arriva in cima, non forzare: trasformala in una negativa lenta e passa al prossimo tentativo.",
+       "weight": false,
+       "alts": []
+      },
+      {
+       "name": "Trazioni negative",
+       "img": "img/giorno3/t-05.jpg",
+       "sets": 3,
+       "reps": "3 da 5 sec",
+       "rest": "90 sec",
+       "how": [
+        "Sali con un gradino fino ad avere il mento sopra la sbarra.",
+        "Togli i piedi e scendi lentamente contando i secondi.",
+        "In basso rimetti i piedi sul gradino e risali senza tirare."
+       ],
+       "warn": "Mai lasciarti cadere a fine discesa: per la schiena l'atterraggio brusco è il rischio maggiore.",
+       "weight": false,
+       "alts": []
+      },
+      {
+       "name": "Trazioni con elastico",
+       "img": "img/giorno3/t-04.jpg",
+       "sets": 3,
+       "reps": "5-6",
+       "rest": "90 sec",
+       "how": [
+        "Elastico agganciato alla sbarra, sotto un ginocchio o un piede.",
+        "Braccia distese in partenza, mento sopra la sbarra, scendi in 2-3 secondi."
+       ],
+       "warn": "Niente slancio. Togli l'elastico con i piedi sul gradino.",
+       "weight": false,
+       "alts": [
+        {
+         "text": "Senza elastico: macchina per trazioni assistite, stesse serie.",
+         "img": "img/giorno3/macchina.jpg"
+        }
+       ]
+      },
+      {
+       "name": "Piegamenti su panca",
+       "img": "img/giorno3/push-panca.jpg",
+       "sets": 3,
+       "reps": "8-12",
+       "rest": "90 sec",
+       "how": [
+        "Mani sul bordo della panca, poco più larghe delle spalle, corpo dritto.",
+        "Porta il petto verso la panca, gomiti a 45° dal corpo, spingi via."
+       ],
+       "warn": "Addominali e glutei contratti: la schiena non deve incurvarsi verso il basso.",
+       "weight": false,
+       "alts": []
+      },
+      {
+       "name": "Rematore inverso (australian row)",
+       "img": "img/giorno3/t-03.jpg",
+       "sets": 3,
+       "reps": "8-12",
+       "rest": "90 sec",
+       "how": [
+        "Barra del multipower (Smith) o sbarra bassa. Corpo dritto dai talloni alle spalle.",
+        "Tira il petto verso la barra stringendo le scapole, scendi in 2 secondi.",
+        "Più sei in piedi, più è facile. Per facilitarlo, piega le ginocchia."
+       ],
+       "warn": "Glutei e addominali contratti: il bacino non deve cedere verso il basso.",
+       "weight": false,
+       "alts": []
+      },
+      {
+       "name": "Squat sulla panca",
+       "img": "img/giorno3/squat.jpg",
+       "sets": 3,
+       "reps": "10-12",
+       "rest": "90 sec",
+       "how": [
+        "In piedi davanti a una panca, piedi alla larghezza delle spalle, braccia in avanti.",
+        "Scendi come per sederti, sfiora la panca senza appoggiare il peso, risali."
+       ],
+       "warn": "Schiena dritta e petto alto: non arrotondare la zona lombare in basso.",
+       "weight": false,
+       "alts": []
+      },
+      {
+       "name": "Ponte glutei",
+       "img": "img/giorno3/ponte.jpg",
+       "sets": 2,
+       "reps": "12",
+       "rest": "90 sec",
+       "how": [
+        "Sdraiato, ginocchia piegate, piedi a terra.",
+        "Spingi con i talloni e alza il bacino fino a una linea dritta spalle-ginocchia, pausa di 1 secondo."
+       ],
+       "warn": "Sali con i glutei, non inarcando la schiena.",
+       "weight": false,
+       "alts": []
+      },
+      {
+       "name": "Hollow body raccolto",
+       "img": "img/giorno3/t-07.jpg",
+       "sets": 3,
+       "reps": "20 sec",
+       "rest": "90 sec",
+       "how": [
+        "Sdraiato, zona lombare schiacciata a terra.",
+        "Versione principiante: ginocchia piegate verso il petto, spalle appena sollevate. Distendi le gambe solo quando diventa facile."
+       ],
+       "warn": "Se la schiena si stacca da terra, piega di più le ginocchia.",
+       "weight": false,
+       "alts": [
+        {
+         "text": "Se dà fastidio alla schiena: dead bug, 8 per lato.",
+         "img": "img/giorno3/deadbug.jpg"
+        }
+       ]
+      },
+      {
+       "name": "Plank sugli avambracci",
+       "img": "img/giorno3/plank.jpg",
+       "sets": 2,
+       "reps": "20-30 sec",
+       "rest": "90 sec",
+       "how": [
+        "Gomiti sotto le spalle, corpo dritto dalla testa ai talloni.",
+        "Respira normale per tutta la durata."
+       ],
+       "warn": "Se il bacino scende o senti la schiena, ferma la serie.",
+       "weight": false,
+       "alts": []
+      }
+     ]
+    },
+    {
+     "name": "Livello 2",
+     "sub": "Settimane 5-8. Da singole a serie da 2-3, fino a 5 trazioni di fila.",
+     "test": [
+      "2 serie da 2 trazioni pulite.",
+      "3 serie da 3 trazioni.",
+      "5 trazioni di fila: a quel punto passiamo a una scheda calisthenics di livello successivo."
+     ],
+     "exercises": [
+      {
+       "name": "Appeso alla sbarra (dead hang)",
+       "img": "img/giorno3/t-01.jpg",
+       "sets": 2,
+       "reps": "30 sec (riscaldamento)",
+       "rest": "90 sec",
+       "how": [
+        "Presa poco più larga delle spalle, sali con un gradino e togli i piedi.",
+        "Braccia distese, spalle leggermente lontane dalle orecchie, respira normale."
+       ],
+       "warn": "Per scendere rimetti i piedi sul gradino: non saltare giù.",
+       "weight": false,
+       "alts": []
+      },
+      {
+       "name": "Trazioni scapolari",
+       "img": "img/giorno3/t-02.jpg",
+       "sets": 2,
+       "reps": "10 (riscaldamento)",
+       "rest": "90 sec",
+       "how": [
+        "Dall'appeso, senza piegare i gomiti, tira le spalle in basso e indietro.",
+        "Il corpo sale di pochi centimetri: pausa di 1 secondo, poi torna giù lento."
+       ],
+       "warn": "È un movimento piccolo: i gomiti restano distesi.",
+       "weight": false,
+       "alts": []
+      },
+      {
+       "name": "Trazione singola",
+       "img": "img/giorno3/t-08.jpg",
+       "sets": 4,
+       "reps": "1-2",
+       "rest": "2-3 min",
+       "how": [
+        "Parti a braccia distese, fermo, senza slancio.",
+        "Tira fino al mento sopra la sbarra, poi scendi controllato in 2-3 secondi.",
+        "Una ripetizione per serie, pulita. Riposo pieno, 2-3 minuti."
+       ],
+       "warn": "Se la trazione non arriva in cima, non forzare: trasformala in una negativa lenta e passa al prossimo tentativo.",
+       "weight": false,
+       "alts": []
+      },
+      {
+       "name": "Trazioni negative",
+       "img": "img/giorno3/t-05.jpg",
+       "sets": 3,
+       "reps": "3 da 6-8 sec",
+       "rest": "90 sec",
+       "how": [
+        "Sali con un gradino fino ad avere il mento sopra la sbarra.",
+        "Togli i piedi e scendi lentamente contando i secondi.",
+        "In basso rimetti i piedi sul gradino e risali senza tirare."
+       ],
+       "warn": "Mai lasciarti cadere a fine discesa: per la schiena l'atterraggio brusco è il rischio maggiore.",
+       "weight": false,
+       "alts": []
+      },
+      {
+       "name": "Tenuta in alto",
+       "img": "img/giorno3/t-06.jpg",
+       "sets": 2,
+       "reps": "10-15 sec",
+       "rest": "90 sec",
+       "how": [
+        "Sali con il gradino: mento sopra la sbarra, gomiti piegati.",
+        "Resta fermo. Quando cedi, scendi lento."
+       ],
+       "warn": "Gambe ferme e respira: non trattenere il fiato.",
+       "weight": false,
+       "alts": []
+      },
+      {
+       "name": "Trazioni con elastico",
+       "img": "img/giorno3/t-04.jpg",
+       "sets": 3,
+       "reps": "6-8 (elastico più leggero)",
+       "rest": "90 sec",
+       "how": [
+        "Elastico agganciato alla sbarra, sotto un ginocchio o un piede.",
+        "Braccia distese in partenza, mento sopra la sbarra, scendi in 2-3 secondi."
+       ],
+       "warn": "Niente slancio. Togli l'elastico con i piedi sul gradino.",
+       "weight": false,
+       "alts": [
+        {
+         "text": "Senza elastico: macchina per trazioni assistite, stesse serie.",
+         "img": "img/giorno3/macchina.jpg"
+        }
+       ]
+      },
+      {
+       "name": "Piegamenti a terra",
+       "img": "img/giorno3/push-terra.jpg",
+       "sets": 3,
+       "reps": "5-10",
+       "rest": "90 sec",
+       "how": [
+        "Mani sotto le spalle, corpo dritto dai talloni alla testa.",
+        "Scendi fino a pochi centimetri dal pavimento, spingi via."
+       ],
+       "warn": "Se la schiena cede verso il basso, torna ai piegamenti su panca per le ultime serie.",
+       "weight": false,
+       "alts": []
+      },
+      {
+       "name": "Rematore inverso (australian row)",
+       "img": "img/giorno3/t-03.jpg",
+       "sets": 3,
+       "reps": "8-12 (barra più bassa)",
+       "rest": "90 sec",
+       "how": [
+        "Barra del multipower (Smith) o sbarra bassa. Corpo dritto dai talloni alle spalle.",
+        "Tira il petto verso la barra stringendo le scapole, scendi in 2 secondi.",
+        "Più sei in piedi, più è facile. Per facilitarlo, piega le ginocchia."
+       ],
+       "warn": "Glutei e addominali contratti: il bacino non deve cedere verso il basso.",
+       "weight": false,
+       "alts": []
+      },
+      {
+       "name": "Squat sulla panca",
+       "img": "img/giorno3/squat.jpg",
+       "sets": 3,
+       "reps": "12-15",
+       "rest": "90 sec",
+       "how": [
+        "In piedi davanti a una panca, piedi alla larghezza delle spalle, braccia in avanti.",
+        "Scendi come per sederti, sfiora la panca senza appoggiare il peso, risali."
+       ],
+       "warn": "Schiena dritta e petto alto: non arrotondare la zona lombare in basso.",
+       "weight": false,
+       "alts": []
+      },
+      {
+       "name": "Ponte glutei",
+       "img": "img/giorno3/ponte.jpg",
+       "sets": 2,
+       "reps": "15",
+       "rest": "90 sec",
+       "how": [
+        "Sdraiato, ginocchia piegate, piedi a terra.",
+        "Spingi con i talloni e alza il bacino fino a una linea dritta spalle-ginocchia, pausa di 1 secondo."
+       ],
+       "warn": "Sali con i glutei, non inarcando la schiena.",
+       "weight": false,
+       "alts": []
+      },
+      {
+       "name": "Hollow body raccolto",
+       "img": "img/giorno3/t-07.jpg",
+       "sets": 3,
+       "reps": "30 sec",
+       "rest": "90 sec",
+       "how": [
+        "Sdraiato, zona lombare schiacciata a terra.",
+        "Versione principiante: ginocchia piegate verso il petto, spalle appena sollevate. Distendi le gambe solo quando diventa facile."
+       ],
+       "warn": "Se la schiena si stacca da terra, piega di più le ginocchia.",
+       "weight": false,
+       "alts": [
+        {
+         "text": "Se dà fastidio alla schiena: dead bug, 8 per lato.",
+         "img": "img/giorno3/deadbug.jpg"
+        }
+       ]
+      },
+      {
+       "name": "Plank sugli avambracci",
+       "img": "img/giorno3/plank.jpg",
+       "sets": 2,
+       "reps": "30-40 sec",
+       "rest": "90 sec",
+       "how": [
+        "Gomiti sotto le spalle, corpo dritto dalla testa ai talloni.",
+        "Respira normale per tutta la durata."
+       ],
+       "warn": "Se il bacino scende o senti la schiena, ferma la serie.",
+       "weight": false,
+       "alts": []
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
